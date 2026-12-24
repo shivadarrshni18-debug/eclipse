@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080b18">
+  <meta name="description" content="Eclipse Monochord — a cosmic ratio-alignment action puzzle.">
+  <title>ECLIPSE — Monochord</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/eclipse.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles/tokens.css">
+  <link rel="stylesheet" href="./styles/main.css">
+  <link rel="stylesheet" href="./styles/mobile.css">
+</head>
+<body>
+  <div class="starfield" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Eclipse home"><span class="brand-mark">◉</span><span>ECLIPSE</span></a>
+    <div class="top-meta"><span class="status-dot"></span><span>OBSERVATORY NETWORK ONLINE</span></div>
+    <button class="icon-button" id="sound-toggle" type="button" aria-label="Toggle sound" aria-pressed="false">♫</button>
+  </header>
+  <main id="app">
+    <section class="screen active" id="menu-screen" aria-labelledby="game-title">
+      <div class="hero-copy">
+        <p class="eyebrow">A COSMIC ALIGNMENT EXPERIMENT</p>
+        <h1 id="game-title">ECLIPSE<span>MONOCHORD</span></h1>
+        <p class="intro">Tune the observatory strings. Find the perfect ratio. Keep the charged nodes apart.</p>
+      </div>
+      <div class="menu-layout">
+        <div class="orbital-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="sun"></div><div class="moon"></div><i class="orbit-dot"></i></div>
+        <div class="menu-panel">
+          <p class="panel-kicker">MISSION SELECT</p>
+          <button class="level-card selected" data-level="0" type="button"><span class="level-number">01</span><span><strong>First Resonance</strong><small>Learn the monochord · Easy</small></span><span class="level-state">▶</span></button>
+          <button class="level-card" data-level="1" type="button"><span class="level-number">02</span><span><strong>Penumbra Drift</strong><small>Moving shadows · Advanced</small></span><span class="level-state">✦</span></button>
+          <button class="primary-button" id="start-button" type="button">ENTER OBSERVATORY <span>↗</span></button>
+          <p class="micro-copy">2 LEVELS · KEYBOARD + TOUCH · AUTO-SAVE</p>
+        </div>
+      </div>
+      <footer class="menu-footer"><span>FIELD NOTES / 2086</span><span>UMBRA • PENUMBRA • RESONANCE</span></footer>
+    </section>
+    <section class="screen" id="game-screen" aria-label="Game">
+      <div class="game-heading"><div><p class="eyebrow" id="level-kicker">LEVEL 01 / TRAINING</p><h2 id="level-title">First Resonance</h2></div><button class="ghost-button" id="exit-button" type="button">← EXIT</button></div>
+      <div class="game-hud">
+        <div><small>STRING RATIO</small><strong id="ratio-readout">1 : 2</strong></div>
+        <div><small>ALIGNMENT</small><strong id="alignment-readout">0%</strong></div>
+        <div><small>TIME</small><strong id="timer-readout">00:00</strong></div>
+        <div><small>ATTEMPTS</small><strong id="attempt-readout">0</strong></div>
+      </div>
+      <div class="board-shell">
+        <canvas id="game-canvas" aria-label="Puzzle board. Drag glowing nodes along the rails to align them with target markers." tabindex="0"></canvas>
+        <div class="canvas-hint" id="canvas-hint">DRAG THE GLOWING NODES TO THEIR TARGET MARKERS</div>
+      </div>
+      <div class="game-controls">
+        <p id="objective-text">Align each node with its ratio marker. Opposite charges must remain on separate rails.</p>
+        <div class="control-actions"><button class="ghost-button" id="reset-button" type="button">↺ RESET</button><button class="primary-button" id="check-button" type="button">CHECK ALIGNMENT <span>→</span></button></div>
+      </div>
+      <p class="sr-only" id="live-status" aria-live="polite"></p>
+    </section>
+    <section class="screen" id="result-screen" aria-labelledby="result-title">
+      <div class="result-symbol" aria-hidden="true">✧</div><p class="eyebrow">OBSERVATORY REPORT</p><h2 id="result-title">RESONANCE ACHIEVED</h2><p id="result-copy">The monochord is aligned.</p>
+      <div class="result-stats"><div><small>ACCURACY</small><strong id="result-accuracy">100%</strong></div><div><small>TIME</small><strong id="result-time">00:00</strong></div></div>
+      <button class="primary-button" id="next-button" type="button">CONTINUE <span>→</span></button><button class="ghost-button" id="menu-button" type="button">BACK TO MISSION SELECT</button>
+    </section>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
