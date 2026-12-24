@@ -34,6 +34,18 @@
           <button class="level-card" data-level="1" type="button"><span class="level-number">02</span><span><strong>Penumbra Drift</strong><small>Moving shadows · Advanced</small></span><span class="level-state">✦</span></button>
           <button class="primary-button" id="start-button" type="button">ENTER OBSERVATORY <span>↗</span></button>
           <p class="micro-copy">2 LEVELS · KEYBOARD + TOUCH · AUTO-SAVE</p>
+          <section class="instructions-card" aria-labelledby="instructions-title">
+            <p class="panel-kicker">NEW PLAYER? START HERE</p>
+            <h2 id="instructions-title">HOW TO PLAY</h2>
+            <ol class="instruction-steps">
+              <li><span>01</span><div><strong>Move the glowing nodes</strong><p>Touch and drag a node along its horizontal string. On a computer, click and drag it with your mouse.</p></div></li>
+              <li><span>02</span><div><strong>Match the golden marker</strong><p>Place every node directly on the vertical golden RATIO MARK line. The line is your target.</p></div></li>
+              <li><span>03</span><div><strong>Keep equal charges apart</strong><p>Nodes marked + must not share a string with another +. The same rule applies to − nodes.</p></div></li>
+              <li><span>04</span><div><strong>Check your alignment</strong><p>Press CHECK ALIGNMENT. If it is not correct, read the message and move the nodes again. Use RESET to start over.</p></div></li>
+            </ol>
+            <div class="legend-row"><span><i class="legend-node cyan">+</i> Positive node</span><span><i class="legend-node gold">−</i> Negative node</span><span><i class="legend-mark"></i> Target marker</span></div>
+            <p class="level-tip"><strong>LEVEL 1:</strong> Practice moving one node on each string to its marker. <strong>LEVEL 2:</strong> Watch the moving purple penumbra zones and finish before the timer reaches zero.</p>
+          </section>
         </div>
       </div>
       <footer class="menu-footer"><span>FIELD NOTES / 2086</span><span>UMBRA • PENUMBRA • RESONANCE</span></footer>
@@ -50,6 +62,11 @@
         <canvas id="game-canvas" aria-label="Puzzle board. Drag glowing nodes along the rails to align them with target markers." tabindex="0"></canvas>
         <div class="canvas-hint" id="canvas-hint">DRAG THE GLOWING NODES TO THEIR TARGET MARKERS</div>
       </div>
+      <aside class="quick-guide" aria-label="How to play reminder">
+        <div><span class="guide-step">1</span><p><strong>DRAG</strong> a glowing + / − node along its string.</p></div>
+        <div><span class="guide-step">2</span><p><strong>ALIGN</strong> its centre with the golden RATIO MARK.</p></div>
+        <div><span class="guide-step">3</span><p><strong>CHECK</strong> your solution. Keep matching charges on different strings.</p></div>
+      </aside>
       <div class="game-controls">
         <p id="objective-text">Align each node with its ratio marker. Opposite charges must remain on separate rails.</p>
         <div class="control-actions"><button class="ghost-button" id="reset-button" type="button">↺ RESET</button><button class="primary-button" id="check-button" type="button">CHECK ALIGNMENT <span>→</span></button></div>
