@@ -10,8 +10,8 @@ export const LEVELS = [
   },
   {
     id: 2, name: "Penumbra Drift", subtitle: "LEVEL 02 / SOLAR FINALE", difficulty: "ADVANCED",
-    description: "The penumbra is drifting. Align both monochords precisely while avoiding the moving shadow fields.",
-    targetRatio: "2 : 3", tolerance: 0.022, timeLimit: 0,
+    description: "The penumbra is drifting. Align both monochords precisely before the 90-second solar window closes. Avoid moving shadow fields.",
+    targetRatio: "2 : 3", tolerance: 0.022, timeLimit: 90,
     rails: [
       { y: .31, target: .4, nodes: [{ id: "C", x: .15, charge: 1, color: "#70e8ed" }, { id: "D", x: .86, charge: -1, color: "#f5c978" }] },
       { y: .69, target: .6, nodes: [{ id: "E", x: .84, charge: 1, color: "#9c8bff" }] }
