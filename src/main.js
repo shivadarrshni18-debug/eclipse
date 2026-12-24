@@ -67,4 +67,5 @@ document.getElementById("menu-button").addEventListener("click",backToMenu);
 document.getElementById("sound-toggle").addEventListener("click",event=>{const on=audio.toggle();event.currentTarget.setAttribute("aria-pressed",String(on));event.currentTarget.textContent=on?"♫":"♪";});
 attachInput(canvas,()=>state,onMove,onSelect,checkAlignment);
 if("serviceWorker" in navigator) window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+document.getElementById("show-instructions").addEventListener("click",()=>document.getElementById("instructions-title").scrollIntoView({behavior:"smooth",block:"center"}));
 selectLevel(0);
