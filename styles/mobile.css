@@ -32,3 +32,14 @@
 @media (prefers-reduced-motion:reduce) {
   *,*::before,*::after { scroll-behavior:auto !important; animation-duration:.01ms !important; transition-duration:.01ms !important; }
 }
+
+@media (max-width:700px) {
+  .instructions-card { padding:16px; margin-top:16px; }
+  .instruction-steps { grid-template-columns:1fr; gap:13px; }
+  .instruction-steps p { font-size:11px; }
+  .legend-row { gap:10px; font-size:9px; }
+  .level-tip { font-size:9px; }
+  .quick-guide { grid-template-columns:1fr; gap:7px; }
+  .quick-guide>div { padding:9px 11px; }
+  .quick-guide p { font-size:10px; }
+}
