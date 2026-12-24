@@ -63,3 +63,25 @@ h1 span { display:block; color:var(--violet); font-size:.56em; letter-spacing:.3
 .result-stats strong { margin-top:8px; font-size:24px; font-weight:400; }
 #menu-button { width:100%; margin-top:12px; }
 .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+
+
+/* Player instructions */
+.instructions-card { margin-top:22px; padding:22px; border:1px solid rgba(112,232,237,.22); border-radius:var(--radius); background:linear-gradient(145deg,rgba(112,232,237,.055),rgba(156,139,255,.055)); }
+.instructions-card h2 { margin:4px 0 17px; font-size:22px; letter-spacing:.08em; font-weight:500; }
+.instruction-steps { display:grid; grid-template-columns:1fr 1fr; gap:16px 22px; padding:0; margin:0; list-style:none; }
+.instruction-steps li { display:flex; align-items:flex-start; gap:11px; }
+.instruction-steps li>span { flex:0 0 27px; height:27px; display:grid; place-items:center; border-radius:50%; color:#07121d; background:var(--cyan); font-size:10px; font-weight:900; }
+.instruction-steps strong { display:block; color:var(--text); font-size:12px; }
+.instruction-steps p { margin:5px 0 0; color:#aab3ce; font-size:11px; line-height:1.6; }
+.legend-row { display:flex; flex-wrap:wrap; gap:14px; padding:14px 0 11px; margin-top:15px; border-top:1px solid var(--line); color:#b9c2dc; font-size:10px; }
+.legend-row>span { display:flex; align-items:center; gap:7px; }
+.legend-node { width:19px; height:19px; display:inline-grid; place-items:center; border-radius:50%; color:#08121d; font-size:11px; font-style:normal; font-weight:900; }
+.legend-node.cyan { background:var(--cyan); }.legend-node.gold { background:var(--gold); }
+.legend-mark { height:20px; border-left:2px dashed var(--gold); }
+.level-tip { margin:4px 0 0; padding:11px 12px; border-radius:8px; background:rgba(245,201,120,.07); color:#c5cbe0; font-size:10px; line-height:1.7; }
+.level-tip strong { color:var(--gold); }
+.quick-guide { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:14px 0; }
+.quick-guide>div { display:flex; align-items:flex-start; gap:9px; padding:12px; border:1px solid var(--line); border-radius:9px; background:rgba(255,255,255,.025); }
+.guide-step { flex:0 0 22px; height:22px; display:grid; place-items:center; border-radius:50%; color:#07121d; background:var(--gold); font-size:10px; font-weight:900; }
+.quick-guide p { margin:0; color:#aab3ce; font-size:10px; line-height:1.55; }
+.quick-guide strong { color:var(--cyan); letter-spacing:.08em; }
