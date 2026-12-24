@@ -85,3 +85,7 @@ h1 span { display:block; color:var(--violet); font-size:.56em; letter-spacing:.3
 .guide-step { flex:0 0 22px; height:22px; display:grid; place-items:center; border-radius:50%; color:#07121d; background:var(--gold); font-size:10px; font-weight:900; }
 .quick-guide p { margin:0; color:#aab3ce; font-size:10px; line-height:1.55; }
 .quick-guide strong { color:var(--cyan); letter-spacing:.08em; }
+
+.how-to-link { display:inline-flex; align-items:center; gap:9px; margin-top:13px; padding:9px 13px; border:1px solid rgba(112,232,237,.45); border-radius:999px; background:rgba(112,232,237,.07); color:var(--cyan); font-size:10px; font-weight:800; letter-spacing:.14em; cursor:pointer; }
+.how-to-link:hover { background:rgba(112,232,237,.15); }
+.instructions-card { width:min(850px,100%); margin:28px auto 12px; scroll-margin-top:24px; }
