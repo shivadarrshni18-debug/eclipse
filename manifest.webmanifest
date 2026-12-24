@@ -1,0 +1,12 @@
+{
+  "name": "Eclipse Monochord",
+  "short_name": "Eclipse",
+  "description": "A cosmic monochord ratio-alignment puzzle.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#080b18",
+  "theme_color": "#080b18",
+  "icons": [{"src":"./assets/eclipse.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
