@@ -11,10 +11,13 @@ export function createUI() {
     text("live-status",state.feedback || "Puzzle in progress");
   }
   function showResult(state,level) {
-    text("result-title",state.levelId===2?"SOLAR RESONANCE ACHIEVED":"RESONANCE ACHIEVED");
-    text("result-copy","Every string is aligned. The observatory is stable.");
+    const failed=Boolean(state.failed);
+    text("result-title",failed?"SOLAR WINDOW MISSED":state.levelId===2?"SOLAR RESONANCE ACHIEVED":"RESONANCE ACHIEVED");
+    text("result-copy",failed?"The shadow cycle ended before the strings were aligned. Restart the level and try a new timing.":"Every string is aligned. The observatory is stable.");
     text("result-accuracy",Math.round(state.alignment*100)+"%");
-    text("result-time",formatTime(state.elapsed)); show("result-screen");
+    text("result-time",formatTime(state.elapsed));
+    text("next-button",failed?"↻ TRY AGAIN":state.levelId===1?"CONTINUE →":"RETURN TO MENU");
+    show("result-screen");
   }
   return { $,show,text,formatTime,setLevel,updateHud,showResult };
 }
